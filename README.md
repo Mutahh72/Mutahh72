@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Mutahh72/portfolio/main/portfolio/banner.png" alt="Hello, I'm Ronald" width="100%">
+<img src="banner.png" alt="Hello, I'm Ronald" width="100%">
 
 I'm Ronald, a tech creative from Nairobi. I co-founded [Hili](https://hiliproductions.vercel.app/), a creative studio. I also run a tech blog, and I'm researching how AI can use less water and power.
 
@@ -14,7 +14,7 @@ Hili's ticketing platform for events and movies.
 **[Beyond the Interface](https://www.beyondtheinterface.africa)**
 An independent publication on Africa in the global tech race.
 
-**[Sustainable data centres](https://github.com/Mutahh72/sustainable-ai-infrastructure)**
+**Sustainable data centres**
 Research on ways to make data centres more sustainable, starting with Nairobi. The first method I'm testing uses real hourly weather data to see how often outside air could do the cooling.
 
 **PEAK**
