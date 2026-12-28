@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Mutahh72/portfolio/main/banner.png" alt="Hello, I'm Ronald" width="100%">
+<img src="https://raw.githubusercontent.com/Mutahh72/portfolio/main/portfolio/banner.png" alt="Hello, I'm Ronald" width="100%">
 
 I'm Ronald, a tech creative from Nairobi. I co-founded [Hili](https://hiliproductions.vercel.app/), a creative studio. I also run a tech blog, and I'm researching how AI can use less water and power.
 
